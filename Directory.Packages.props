@@ -4,7 +4,7 @@
   </PropertyGroup>
   <ItemGroup>
     <!-- Common -->
-    <PackageVersion Include="Giraffe" Version="8.2.0" />
+    <PackageVersion Include="Giraffe" Version="8.3.0" />
     <PackageVersion Include="Ionide.KeepAChangelog.Tasks" Version="0.3.1" />
     <PackageVersion Include="FSharp.Core" Version="10.0.100" />
     <!-- Giraffe.OpenApi -->
@@ -16,6 +16,6 @@
     <!-- Analyzers -->
     <PackageVersion Include="FSharp.Analyzers.Build" Version="0.5.0" />
     <PackageVersion Include="G-Research.FSharp.Analyzers" Version="0.27.0" />
-    <PackageVersion Include="Ionide.Analyzers" Version="0.17.0" />
+    <PackageVersion Include="Ionide.Analyzers" Version="0.20.0" />
   </ItemGroup>
 </Project>
